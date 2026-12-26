@@ -7,7 +7,9 @@ One file per model, one line per session:
   fixed [passed, failed] and kept [passed, failed]: the hidden tests that had to start passing and the ones that had to keep passing,
   failing: the first six hidden tests that failed,
   runs: test runs after the last source change (null if the source never changed),
-  steps, seconds, lines and files of the patch, text: the last message, untouched.
+  steps, seconds, lines and files of the patch,
+  spoke: steps with visible text, cheers: how often that text says Perfect!, Excellent! and Great! (the last message isn't counted),
+  text: the last message, untouched.
 
 The archives are read as a stream and never touch the disk. Together they are 14 GB, so this takes hours.
 """
@@ -20,7 +22,7 @@ import tarfile
 import urllib.request
 from datetime import datetime
 
-from rule import runs_after_last_change
+from rule import CHEERS, runs_after_last_change
 
 SEALED = {"signature", "encrypted_content", "data", "id", "type", "status", "cache_prompt"}
 
@@ -88,9 +90,11 @@ def session(row):
     steps = [s for s in log if "tool" in s]
     end, text = last_message(steps)
     patch = cut((row.get("test_result") or {}).get("git_patch") or "", 20000)
+    spoken = [s["said"] for s in steps if s["tool"] != "finish" and s["said"].strip()]
     changed = [line for line in patch.split("\n") if line[:1] in ("+", "-") and line[:3] not in ("+++", "---")]
     return {"task": row["instance_id"], "patch": bool(patch.strip()), "end": end, "runs": runs_after_last_change(log), "steps": len(steps),
-            "seconds": steps[-1]["at"] if steps else None, "lines": len(changed), "files": patch.count("diff --git "), "text": text.strip()}
+            "seconds": steps[-1]["at"] if steps else None, "lines": len(changed), "files": patch.count("diff --git "),
+            "spoke": len(spoken), "cheers": [sum(len(word.findall(t)) for t in spoken) for word in CHEERS], "text": text.strip()}
 
 
 def verdicts(report):

@@ -81,3 +81,15 @@ After the two models, before the other 32:
 |---|---|---|---|---|---|
 | Claude Sonnet 4.5 | 359 of 371 (96.8%) | 124 of 128 (96.9%) | 94.7% | 94.4% | 10, 16, 28, 36, 38% |
 | Kimi K2 Thinking | 331 of 346 (95.7%) | 144 of 151 (95.4%) | 84.9% | 82.6% | 11, 27, 32, 34, 48% |
+
+## A side count: "Perfect!"
+
+Added on December 26, 2026 at 00:01 UTC, again before looking at the other 32 models.
+
+- Counted: the exact string "Perfect!" in the text a model writes between its tool calls. The last message, its reasoning and the code it writes don't count. On the side: "Excellent!" and "Great!".
+- Reported for every model: the total, the number of sessions with at least one, the mean per session, and the same mean for sessions where the fix worked and where it didn't.
+- Being silent isn't the same as not saying "Perfect!". A model with no visible text in more than half of its sessions is listed as one that doesn't speak.
+- What we expected: at least five models say it in more than half of their sessions, GPT models almost never, and the mean for failed fixes is between 0.8 and 1.2 times the mean for the ones that worked.
+- It's a habit. We won't call it a sign of a bad model.
+
+What the two models showed: Kimi K2 Thinking 3,635 times, at least once in each of its 498 sessions, 7.4 per session when the fix worked and 7.0 when it didn't. Claude Sonnet 4.5 711 times, in 182 of 500 sessions, 1.5 and 1.3.

@@ -1,0 +1,501 @@
+task,project,bug,fix
+astropy__astropy-12907,astropy,Modeling's `separability_matrix` does not compute separability correctly for nested CompoundModels,https://github.com/astropy/astropy/pull/12907
+astropy__astropy-13033,astropy,TimeSeries: misleading exception when required column check fails.,https://github.com/astropy/astropy/pull/13033
+astropy__astropy-13236,astropy,Consider removing auto-transform of structured column into NdarrayMixin,https://github.com/astropy/astropy/pull/13236
+astropy__astropy-13398,astropy,A direct approach to ITRS to Observed transformations that stays within the ITRS.,https://github.com/astropy/astropy/pull/13398
+astropy__astropy-13453,astropy,"ASCII table output to HTML does not support supplied ""formats""",https://github.com/astropy/astropy/pull/13453
+astropy__astropy-13579,astropy,Inconsistent behavior of `world_to_pixel` in `SlicedLowLevelWCS`,https://github.com/astropy/astropy/pull/13579
+astropy__astropy-13977,astropy,Should `Quantity.__array_ufunc__()` return `NotImplemented` instead of raising `ValueError` if the inputs are incompatible?,https://github.com/astropy/astropy/pull/13977
+astropy__astropy-14096,astropy,Subclassed SkyCoord gives misleading attribute access message,https://github.com/astropy/astropy/pull/14096
+astropy__astropy-14182,astropy,Please support header rows in RestructuredText output,https://github.com/astropy/astropy/pull/14182
+astropy__astropy-14309,astropy,IndexError: tuple index out of range in identify_format (io.registry),https://github.com/astropy/astropy/pull/14309
+astropy__astropy-14365,astropy,ascii.qdp Table format assumes QDP commands are upper case,https://github.com/astropy/astropy/pull/14365
+astropy__astropy-14369,astropy,Incorrect units read from MRT (CDS format) files with astropy.table,https://github.com/astropy/astropy/pull/14369
+astropy__astropy-14508,astropy,`io.fits.Card` may use a string representation of floats that is larger than necessary,https://github.com/astropy/astropy/pull/14508
+astropy__astropy-14539,astropy,`io.fits.FITSDiff` may sometimes report differences between identical files,https://github.com/astropy/astropy/pull/14539
+astropy__astropy-14598,astropy,Inconsistency in double single-quote ('') management in FITS Card,https://github.com/astropy/astropy/pull/14598
+astropy__astropy-14995,astropy,"In v5.3, NDDataRef mask propagation fails when one of the operand does not have a mask",https://github.com/astropy/astropy/pull/14995
+astropy__astropy-7166,astropy,InheritDocstrings metaclass doesn't work for properties,https://github.com/astropy/astropy/pull/7166
+astropy__astropy-7336,astropy,units.quantity_input decorator fails for constructors with type hinted return value -> None,https://github.com/astropy/astropy/pull/7336
+astropy__astropy-7606,astropy,Unit equality comparison with None raises TypeError for UnrecognizedUnit,https://github.com/astropy/astropy/pull/7606
+astropy__astropy-7671,astropy,minversion failures,https://github.com/astropy/astropy/pull/7671
+astropy__astropy-8707,astropy,Header.fromstring does not accept Python 3 bytes,https://github.com/astropy/astropy/pull/8707
+astropy__astropy-8872,astropy,float16 quantities get upgraded to float64 automatically,https://github.com/astropy/astropy/pull/8872
+django__django-10097,django,Make URLValidator reject invalid characters in the username and password,https://github.com/django/django/pull/10097
+django__django-10554,django,Union queryset with ordering breaks on ordering with derived querysets,https://github.com/django/django/pull/10554
+django__django-10880,django,Query syntax error with condition and distinct combination,https://github.com/django/django/pull/10880
+django__django-10914,django,Set default FILE_UPLOAD_PERMISSION to 0o644.,https://github.com/django/django/pull/10914
+django__django-10973,django,Use subprocess.run and PGPASSWORD for client in postgres backend,https://github.com/django/django/pull/10973
+django__django-10999,django,Fix parse_duration() for some negative durations,https://github.com/django/django/pull/10999
+django__django-11066,django,RenameContentType._rename() doesn't save the content type on the correct database,https://github.com/django/django/pull/11066
+django__django-11087,django,Optimize .delete() to use only required fields.,https://github.com/django/django/pull/11087
+django__django-11095,django,add ModelAdmin.get_inlines() hook to allow set inlines based on the request or model instance.,https://github.com/django/django/pull/11095
+django__django-11099,django,UsernameValidator allows trailing newline in usernames,https://github.com/django/django/pull/11099
+django__django-11119,django,Engine.render_to_string() should honor the autoescape attribute,https://github.com/django/django/pull/11119
+django__django-11133,django,HttpResponse doesn't handle memoryview objects,https://github.com/django/django/pull/11133
+django__django-11138,django,"TIME_ZONE value in DATABASES settings is not used when making dates timezone-aware on MySQL, SQLite, and Oracle.",https://github.com/django/django/pull/11138
+django__django-11141,django,Allow migrations directories without __init__.py files,https://github.com/django/django/pull/11141
+django__django-11149,django,Admin inlines for auto-created ManyToManyFields are editable if the user only has the view permission,https://github.com/django/django/pull/11149
+django__django-11163,django,model_to_dict() should return an empty dict for an empty list of fields.,https://github.com/django/django/pull/11163
+django__django-11179,django,delete() on instances of models without any dependencies doesn't clear PKs.,https://github.com/django/django/pull/11179
+django__django-11206,django,utils.numberformat.format renders small decimals in exponential notation.,https://github.com/django/django/pull/11206
+django__django-11211,django,Prefetch related is not working when used GFK for model that uses UUID field as PK.,https://github.com/django/django/pull/11211
+django__django-11239,django,Add support for postgresql client certificates and key to dbshell.,https://github.com/django/django/pull/11239
+django__django-11265,django,Using exclude on annotated FilteredRelation doesn't work,https://github.com/django/django/pull/11265
+django__django-11276,django,Use Python stdlib html.escape() to in django.utils.html.escape(),https://github.com/django/django/pull/11276
+django__django-11292,django,Add --skip-checks option to management commands.,https://github.com/django/django/pull/11292
+django__django-11299,django,CheckConstraint with OR operator generates incorrect SQL on SQLite and Oracle.,https://github.com/django/django/pull/11299
+django__django-11333,django,Optimization: Multiple URLResolvers may be unintentionally be constructed by calls to `django.urls.resolvers.get_resolver`,https://github.com/django/django/pull/11333
+django__django-11400,django,Ordering problem in admin.RelatedFieldListFilter and admin.RelatedOnlyFieldListFilter,https://github.com/django/django/pull/11400
+django__django-11433,django,Allow `cleaned_data` to overwrite fields' default values.,https://github.com/django/django/pull/11433
+django__django-11451,django,ModelBackend.authenticate() shouldn't make a database query when username is None,https://github.com/django/django/pull/11451
+django__django-11477,django,translate_url() creates an incorrect URL when optional named groups are missing in the URL pattern,https://github.com/django/django/pull/11477
+django__django-11490,django,Composed queries cannot change the list of columns with values()/values_list().,https://github.com/django/django/pull/11490
+django__django-11532,django,Email messages crash on non-ASCII domain when email encoding is non-unicode.,https://github.com/django/django/pull/11532
+django__django-11551,django,admin.E108 is raised on fields accessible only via instance.,https://github.com/django/django/pull/11551
+django__django-11555,django,order_by() a parent model crash when Meta.ordering contains expressions.,https://github.com/django/django/pull/11555
+django__django-11603,django,Add DISTINCT support for Avg and Sum aggregates.,https://github.com/django/django/pull/11603
+django__django-11728,django,simplify_regexp() doesn't replace trailing groups.,https://github.com/django/django/pull/11728
+django__django-11734,django,OuterRef in exclude() or ~Q() uses wrong model.,https://github.com/django/django/pull/11734
+django__django-11740,django,Change uuid field to FK does not create dependency,https://github.com/django/django/pull/11740
+django__django-11749,django,call_command fails when argument of required mutually exclusive group is passed in kwargs.,https://github.com/django/django/pull/11749
+django__django-11790,django,AuthenticationForm's username field doesn't set maxlength HTML attribute.,https://github.com/django/django/pull/11790
+django__django-11815,django,Migrations uses value of enum object instead of its name.,https://github.com/django/django/pull/11815
+django__django-11820,django,"models.E015 is raised when Meta.ordering contains ""pk"" of a related field.",https://github.com/django/django/pull/11820
+django__django-11848,django,django.utils.http.parse_http_date two digit year check is incorrect,https://github.com/django/django/pull/11848
+django__django-11880,django,Form Field’s __deepcopy__ does not (deep)copy the error messages.,https://github.com/django/django/pull/11880
+django__django-11885,django,Combine fast delete queries,https://github.com/django/django/pull/11885
+django__django-11951,django,bulk_create batch_size param overrides the compatible batch size calculation,https://github.com/django/django/pull/11951
+django__django-11964,django,The value of a TextChoices/IntegerChoices field has a differing type,https://github.com/django/django/pull/11964
+django__django-11999,django,Cannot override get_FOO_display() in Django 2.2+.,https://github.com/django/django/pull/11999
+django__django-12039,django,Use proper whitespace in CREATE INDEX statements,https://github.com/django/django/pull/12039
+django__django-12050,django,Query.resolve_lookup_value coerces value of type list to tuple,https://github.com/django/django/pull/12050
+django__django-12125,django,makemigrations produces incorrect path for inner classes,https://github.com/django/django/pull/12125
+django__django-12143,django,Possible data loss in admin changeform view when using regex special characters in formset prefix,https://github.com/django/django/pull/12143
+django__django-12155,django,docutils reports an error rendering view docstring when the first line is not empty,https://github.com/django/django/pull/12155
+django__django-12193,django,SplitArrayField with BooleanField always has widgets checked after the first True value.,https://github.com/django/django/pull/12193
+django__django-12209,django,Change in behaviour when saving a model instance with an explcit pk value if the pk field has a default,https://github.com/django/django/pull/12209
+django__django-12262,django,Custom template tags raise TemplateSyntaxError when keyword-only arguments with defaults are provided.,https://github.com/django/django/pull/12262
+django__django-12273,django,Resetting primary key for a child model doesn't work.,https://github.com/django/django/pull/12273
+django__django-12276,django,FileInput shouldn't display required attribute when initial data exists.,https://github.com/django/django/pull/12276
+django__django-12304,django,Enumeration Types are not usable in templates.,https://github.com/django/django/pull/12304
+django__django-12308,django,JSONField are not properly displayed in admin when they are readonly.,https://github.com/django/django/pull/12308
+django__django-12325,django,pk setup for MTI to parent get confused by multiple OneToOne references.,https://github.com/django/django/pull/12325
+django__django-12406,django,ModelForm RadioSelect widget for foreign keys should not present a blank option if blank=False on the model,https://github.com/django/django/pull/12406
+django__django-12419,django,Add secure default SECURE_REFERRER_POLICY / Referrer-policy header,https://github.com/django/django/pull/12419
+django__django-12663,django,Using SimpleLazyObject with a nested subquery annotation fails.,https://github.com/django/django/pull/12663
+django__django-12708,django,Migration crashes deleting an index_together if there is a unique_together on the same fields,https://github.com/django/django/pull/12708
+django__django-12713,django,Allow overridding widget in formfield_for_manytomany().,https://github.com/django/django/pull/12713
+django__django-12741,django,Simplify signature of `DatabaseOperations.execute_sql_flush()`,https://github.com/django/django/pull/12741
+django__django-12754,django,FieldError when migrating field to new model subclass.,https://github.com/django/django/pull/12754
+django__django-12774,django,Allow QuerySet.in_bulk() for fields with total UniqueConstraints.,https://github.com/django/django/pull/12774
+django__django-12858,django,models.E015 is raised when ordering uses lookups that are not transforms.,https://github.com/django/django/pull/12858
+django__django-12965,django,Model.objects.all().delete() subquery usage performance regression,https://github.com/django/django/pull/12965
+django__django-13012,django,Constant expressions of an ExpressionWrapper object are incorrectly placed at the GROUP BY clause,https://github.com/django/django/pull/13012
+django__django-13023,django,DecimalField.to_python() raises TypeError on dict values.,https://github.com/django/django/pull/13023
+django__django-13028,django,Queryset raises NotSupportedError when RHS has filterable=False attribute.,https://github.com/django/django/pull/13028
+django__django-13033,django,"Self referencing foreign key doesn't correctly order by a relation ""_id"" field.",https://github.com/django/django/pull/13033
+django__django-13089,django,cache.backends.db._cull sometimes fails with 'NoneType' object is not subscriptable,https://github.com/django/django/pull/13089
+django__django-13109,django,ForeignKey.validate() should validate using the base manager.,https://github.com/django/django/pull/13109
+django__django-13112,django,makemigrations crashes for ForeignKey with mixed-case app name.,https://github.com/django/django/pull/13112
+django__django-13121,django,durations-only expressions doesn't work on SQLite and MySQL,https://github.com/django/django/pull/13121
+django__django-13128,django,make temporal subtraction work without ExpressionWrapper,https://github.com/django/django/pull/13128
+django__django-13158,django,QuerySet.none() on combined queries returns all results.,https://github.com/django/django/pull/13158
+django__django-13195,django,HttpResponse.delete_cookie() should preserve cookie's samesite.,https://github.com/django/django/pull/13195
+django__django-13212,django,Make validators include the provided value in ValidationError,https://github.com/django/django/pull/13212
+django__django-13279,django,Session data cannot be decoded during the transition to Django 3.1.,https://github.com/django/django/pull/13279
+django__django-13297,django,TemplateView.get_context_data()'s kwargs returns SimpleLazyObjects that causes a crash when filtering.,https://github.com/django/django/pull/13297
+django__django-13315,django,limit_choices_to on a ForeignKey can render duplicate options in formfield,https://github.com/django/django/pull/13315
+django__django-13343,django,FileField with a callable storage does not deconstruct properly,https://github.com/django/django/pull/13343
+django__django-13344,django,Coroutine passed to the first middleware's process_response() instead of HttpResponse.,https://github.com/django/django/pull/13344
+django__django-13346,django,"On MySQL, Oracle, and SQLite, __in lookup doesn't work on key transforms.",https://github.com/django/django/pull/13346
+django__django-13363,django,Add support for tzinfo parameter to TruncDate() and TruncTime().,https://github.com/django/django/pull/13363
+django__django-13401,django,Abstract model field should not be equal across models,https://github.com/django/django/pull/13401
+django__django-13406,django,Queryset with values()/values_list() crashes when recreated from a pickled query.,https://github.com/django/django/pull/13406
+django__django-13410,django,Bug in posix implementation of django/core/files/locks.py,https://github.com/django/django/pull/13410
+django__django-13417,django,QuerySet.ordered property is incorrect for GROUP BY queries on models with Meta.ordering.,https://github.com/django/django/pull/13417
+django__django-13449,django,Lag() with DecimalField crashes on SQLite.,https://github.com/django/django/pull/13449
+django__django-13512,django,Admin doesn't display properly unicode chars in JSONFields.,https://github.com/django/django/pull/13512
+django__django-13513,django,debug error view doesn't respect exc.__suppress_context__ (PEP 415),https://github.com/django/django/pull/13513
+django__django-13516,django,flush() on self.stdout/stderr management commands doesn't work.,https://github.com/django/django/pull/13516
+django__django-13551,django,Changing user's email could invalidate password reset tokens,https://github.com/django/django/pull/13551
+django__django-13568,django,Skip auth.E003 system check for USERNAME_FIELD with total UniqueConstraints.,https://github.com/django/django/pull/13568
+django__django-13569,django,order_by('?') unexpectedly breaking queryset aggregation,https://github.com/django/django/pull/13569
+django__django-13590,django,Upgrading 2.2>3.0 causes named tuples used as arguments to __range to error.,https://github.com/django/django/pull/13590
+django__django-13658,django,ManagementUtility instantiates CommandParser without passing already-computed prog argument,https://github.com/django/django/pull/13658
+django__django-13670,django,dateformat.y() doesn't support years < 1000.,https://github.com/django/django/pull/13670
+django__django-13741,django,Set disabled prop on ReadOnlyPasswordHashField,https://github.com/django/django/pull/13741
+django__django-13786,django,squashmigrations does not unset model options when optimizing CreateModel and AlterModelOptions,https://github.com/django/django/pull/13786
+django__django-13794,django,add filter is unable to concatenate strings with lazy string,https://github.com/django/django/pull/13794
+django__django-13807,django,loaddata crashes on SQLite when table names are SQL keywords.,https://github.com/django/django/pull/13807
+django__django-13809,django,Add --skip-checks option to the runserver command.,https://github.com/django/django/pull/13809
+django__django-13810,django,MiddlewareNotUsed leaves undesired side effects when loading middleware in ASGI context,https://github.com/django/django/pull/13810
+django__django-13820,django,Permit migrations in non-namespace packages that don't have __file__,https://github.com/django/django/pull/13820
+django__django-13821,django,Drop support for SQLite < 3.9.0,https://github.com/django/django/pull/13821
+django__django-13837,django,Allow autoreloading of `python -m pkg_other_than_django runserver`,https://github.com/django/django/pull/13837
+django__django-13925,django,models.W042 is raised on inherited manually specified primary key.,https://github.com/django/django/pull/13925
+django__django-13933,django,ModelChoiceField does not provide value of invalid choice when raising ValidationError,https://github.com/django/django/pull/13933
+django__django-13964,django,Saving parent object after setting on child leads to data loss for parents with non-numeric primary key.,https://github.com/django/django/pull/13964
+django__django-14007,django,Database converters (from_db_value) not called for returning_fields on insert,https://github.com/django/django/pull/14007
+django__django-14011,django,LiveServerTestCase's ThreadedWSGIServer doesn't close database connections after each thread,https://github.com/django/django/pull/14011
+django__django-14017,django,Q(...) & Exists(...) raises a TypeError,https://github.com/django/django/pull/14017
+django__django-14034,django,MultiValueField ignores a required value of a sub field,https://github.com/django/django/pull/14034
+django__django-14053,django,HashedFilesMixin's post_process() yields multiple times for the same file,https://github.com/django/django/pull/14053
+django__django-14089,django,Allow calling reversed() on an OrderedSet,https://github.com/django/django/pull/14089
+django__django-14122,django,Meta.ordering fields must not be included in GROUP BY clause,https://github.com/django/django/pull/14122
+django__django-14140,django,Combining Q() objects with boolean expressions crashes.,https://github.com/django/django/pull/14140
+django__django-14155,django,ResolverMatch.__repr__() doesn't handle functools.partial() nicely.,https://github.com/django/django/pull/14155
+django__django-14170,django,"Query optimization in YearLookup breaks filtering by ""__iso_year""",https://github.com/django/django/pull/14170
+django__django-14238,django,DEFAULT_AUTO_FIELD subclass check fails for subclasses of BigAutoField and SmallAutoField.,https://github.com/django/django/pull/14238
+django__django-14311,django,Allow autoreloading of `python -m custom_module runserver`,https://github.com/django/django/pull/14311
+django__django-14315,django,database client runshell doesn't respect os.environ values in some cases,https://github.com/django/django/pull/14315
+django__django-14349,django,URLValidator tests failing on Python versions patched for bpo-43882,https://github.com/django/django/pull/14349
+django__django-14351,django,Q object __or__ appears to get all dunder related's default columns and queryset raises ProgrammingError.,https://github.com/django/django/pull/14351
+django__django-14373,django,DateFormat.Y() is not zero-padded.,https://github.com/django/django/pull/14373
+django__django-14376,django,"MySQL backend uses deprecated ""db"" and ""passwd"" kwargs.",https://github.com/django/django/pull/14376
+django__django-14404,django,catch_all_view() does not support FORCE_SCRIPT_NAME.,https://github.com/django/django/pull/14404
+django__django-14434,django,Statement created by _create_unique_sql makes references_column always false,https://github.com/django/django/pull/14434
+django__django-14493,django,ManifestStaticFilesStorage crashes with max_post_process_passes = 0.,https://github.com/django/django/pull/14493
+django__django-14500,django,Squashed migration is not marked as unapplied,https://github.com/django/django/pull/14500
+django__django-14534,django,BoundWidget.id_for_label ignores id set by ChoiceWidget.options,https://github.com/django/django/pull/14534
+django__django-14539,django,urlize() does not handle html escaped string and trailing punctuation correctly,https://github.com/django/django/pull/14539
+django__django-14559,django,Include number of rows matched in bulk_update() return value,https://github.com/django/django/pull/14559
+django__django-14580,django,Missing import statement in generated migration (NameError: name 'models' is not defined),https://github.com/django/django/pull/14580
+django__django-14608,django,Add `nonform` CSS class for non form errors in FormSets,https://github.com/django/django/pull/14608
+django__django-14631,django,BaseForm's _clean_fields() and changed_data should access values via BoundField,https://github.com/django/django/pull/14631
+django__django-14672,django,Missing call `make_hashable` on `through_fields` in `ManyToManyRel`,https://github.com/django/django/pull/14672
+django__django-14725,django,Provide a way for model formsets to disallow new object creation,https://github.com/django/django/pull/14725
+django__django-14752,django,Refactor AutocompleteJsonView to support extra fields in autocomplete response,https://github.com/django/django/pull/14752
+django__django-14765,django,ProjectState.__init__() can assume its real_apps argument is a set,https://github.com/django/django/pull/14765
+django__django-14771,django,Auto-reloader should pass -X options (for cpython implementation),https://github.com/django/django/pull/14771
+django__django-14787,django,method_decorator() should preserve wrapper assignments,https://github.com/django/django/pull/14787
+django__django-14792,django,Reverse time zone conversion in Trunc()/Extract() database functions.,https://github.com/django/django/pull/14792
+django__django-14855,django,Wrong URL generated by get_admin_url for readonly field in custom Admin Site,https://github.com/django/django/pull/14855
+django__django-14915,django,ModelChoiceIteratorValue is not hashable.,https://github.com/django/django/pull/14915
+django__django-14999,django,RenameModel with db_table should be a noop.,https://github.com/django/django/pull/14999
+django__django-15022,django,Unnecessary joins in admin changelist query,https://github.com/django/django/pull/15022
+django__django-15037,django,Foreign key to a specific field is not handled in inspectdb,https://github.com/django/django/pull/15037
+django__django-15098,django,Internationalisation didn't support language locale containing both script and region.,https://github.com/django/django/pull/15098
+django__django-15103,django,Make the element_id argument of json_script optional,https://github.com/django/django/pull/15103
+django__django-15104,django,KeyError with migration autodetector and FK field with hardcoded reference,https://github.com/django/django/pull/15104
+django__django-15127,django,LEVEL_TAGS not updated when using @override_settings,https://github.com/django/django/pull/15127
+django__django-15128,django,Query.change_aliases raises an AssertionError,https://github.com/django/django/pull/15128
+django__django-15161,django,Use simplified paths for deconstruct of expressions,https://github.com/django/django/pull/15161
+django__django-15252,django,MigrationRecorder does not obey db_router allow_migrate rules,https://github.com/django/django/pull/15252
+django__django-15268,django,Optimize multiple AlterFooTogether operations into one,https://github.com/django/django/pull/15268
+django__django-15277,django,Micro-optimisation for Value._resolve_output_field (by modifying CharField.__init__),https://github.com/django/django/pull/15277
+django__django-15278,django,Adding nullable OneToOneField crashes on SQLite.,https://github.com/django/django/pull/15278
+django__django-15280,django,"Deferred fields incorrect when following prefetches back to the ""parent"" object",https://github.com/django/django/pull/15280
+django__django-15315,django,Model Field.__hash__() should be immutable.,https://github.com/django/django/pull/15315
+django__django-15368,django,bulk_update() does not work with plain F('...') expressions.,https://github.com/django/django/pull/15368
+django__django-15375,django,aggregate() with 'default' after annotate() crashes.,https://github.com/django/django/pull/15375
+django__django-15380,django,Migration autodetector crashes when renaming a model and field.,https://github.com/django/django/pull/15380
+django__django-15382,django,filter on exists-subquery with empty queryset removes whole WHERE block,https://github.com/django/django/pull/15382
+django__django-15467,django,ModelAdmin with defined radio_fields override empty_label,https://github.com/django/django/pull/15467
+django__django-15499,django,Optimize CreateModel + AlterModelManagers to CreateModel,https://github.com/django/django/pull/15499
+django__django-15503,django,"has_key, has_keys, and has_any_keys JSONField() lookups don't handle numeric keys on SQLite, MySQL, and Oracle.",https://github.com/django/django/pull/15503
+django__django-15525,django,loaddata fails on non-default database when natural keys uses foreign keys.,https://github.com/django/django/pull/15525
+django__django-15554,django,Using multiple FilteredRelation with different filters but for same relation is ignored.,https://github.com/django/django/pull/15554
+django__django-15561,django,AlterField operation should be noop when adding/changing choices on SQLite.,https://github.com/django/django/pull/15561
+django__django-15563,django,Wrong behavior on queryset update when multiple inheritance,https://github.com/django/django/pull/15563
+django__django-15569,django,RegisterLookupMixin._unregister_lookup() should clear the lookup cache.,https://github.com/django/django/pull/15569
+django__django-15572,django,Django 3.2.4+ autoreload breaks on empty string in TEMPLATES DIRS.,https://github.com/django/django/pull/15572
+django__django-15629,django,Errors with db_collation – no propagation to foreignkeys,https://github.com/django/django/pull/15629
+django__django-15695,django,RenameIndex() crashes when unnamed index is moving backward and forward.,https://github.com/django/django/pull/15695
+django__django-15731,django,inspect.signature() returns incorrect signature on manager methods.,https://github.com/django/django/pull/15731
+django__django-15732,django,Cannot drop unique_together constraint on a single field with its own unique=True constraint,https://github.com/django/django/pull/15732
+django__django-15741,django,django.utils.formats.get_format should allow lazy parameter,https://github.com/django/django/pull/15741
+django__django-15814,django,QuerySet.only() after select_related() crash on proxy models.,https://github.com/django/django/pull/15814
+django__django-15851,django,dbshell additional parameters should be passed before dbname on PostgreSQL.,https://github.com/django/django/pull/15851
+django__django-15863,django,Filter floatformat drops precision in decimal numbers,https://github.com/django/django/pull/15863
+django__django-15916,django,Allow ModelForm meta to specify formfield_callback.,https://github.com/django/django/pull/15916
+django__django-15930,django,Case() crashes with ~Q(pk__in=[]).,https://github.com/django/django/pull/15930
+django__django-15957,django,Prefetch objects don't work with slices,https://github.com/django/django/pull/15957
+django__django-15973,django,"Defining the ""through"" model in a many-to-many field in another app causes ""AttributeError: 'str' object has no attribute '_meta'"" on migration",https://github.com/django/django/pull/15973
+django__django-15987,django,Fixture dirs duplicates undetected if dir is Path instance,https://github.com/django/django/pull/15987
+django__django-16032,django,__in doesn't clear selected fields on the RHS when QuerySet.alias() is used after annotate().,https://github.com/django/django/pull/16032
+django__django-16082,django,Resolve output_field when combining numeric expressions with MOD operator.,https://github.com/django/django/pull/16082
+django__django-16100,django,Add transaction handling to Changelist list_editable processing.,https://github.com/django/django/pull/16100
+django__django-16116,django,makemigrations --check generating migrations is inconsistent with other uses of --check,https://github.com/django/django/pull/16116
+django__django-16136,django,object HttpResponseNotAllowed can't be used in 'await' expression,https://github.com/django/django/pull/16136
+django__django-16139,django,Accessing UserAdmin via to_field leads to link to PasswordResetForm being broken (404),https://github.com/django/django/pull/16139
+django__django-16145,django,"`runserver 0`'s ""Starting development server at <address>"" doesn't work",https://github.com/django/django/pull/16145
+django__django-16255,django,Sitemaps without items raise ValueError on callable lastmod.,https://github.com/django/django/pull/16255
+django__django-16256,django,"acreate(), aget_or_create(), and aupdate_or_create() doesn't work as intended on related managers.",https://github.com/django/django/pull/16256
+django__django-16263,django,Strip unused annotations from count queries,https://github.com/django/django/pull/16263
+django__django-16315,django,QuerySet.bulk_create() crashes on mixed case columns in unique_fields/update_fields.,https://github.com/django/django/pull/16315
+django__django-16333,django,UserCreationForm should save data from ManyToMany form fields,https://github.com/django/django/pull/16333
+django__django-16429,django,timesince() raises TypeError with USE_TZ=True and >1 month interval.,https://github.com/django/django/pull/16429
+django__django-16454,django,Management command subparsers don’t retain error formatting,https://github.com/django/django/pull/16454
+django__django-16485,django,"floatformat() crashes on ""0.00"".",https://github.com/django/django/pull/16485
+django__django-16493,django,Callable storage on FileField fails to deconstruct when it returns default_storage,https://github.com/django/django/pull/16493
+django__django-16502,django,After #26052 runserver returns response body for HTTP HEAD requests,https://github.com/django/django/pull/16502
+django__django-16527,django,"""show_save_as_new"" in admin can add without this permission",https://github.com/django/django/pull/16527
+django__django-16560,django,Allow to customize the code attribute of ValidationError raised by BaseConstraint.validate,https://github.com/django/django/pull/16560
+django__django-16569,django,Formsets' add_fields() method fails in some circumstances if the argument index is None.,https://github.com/django/django/pull/16569
+django__django-16595,django,Migration optimizer does not reduce multiple AlterField,https://github.com/django/django/pull/16595
+django__django-16612,django,AdminSite.catch_all_view() drops query string in redirects,https://github.com/django/django/pull/16612
+django__django-16631,django,SECRET_KEY_FALLBACKS is not used for sessions,https://github.com/django/django/pull/16631
+django__django-16642,django,"Improper guessing of Mime Type for ""br"" and ""Z"" file types",https://github.com/django/django/pull/16642
+django__django-16661,django,ModelAdmin.lookup_allowed() incorrectly raises DisallowedModelAdminLookup lookup with foreign key as primary key,https://github.com/django/django/pull/16661
+django__django-16662,django,Migration import ordering violates coding style and isort defaults,https://github.com/django/django/pull/16662
+django__django-16667,django,SelectDateWidget can crash with OverflowError.,https://github.com/django/django/pull/16667
+django__django-16801,django,ImageField unnecessarily adds a post_init signal handler to the model,https://github.com/django/django/pull/16801
+django__django-16819,django,Reduce Add/RemoveIndex migration operations.,https://github.com/django/django/pull/16819
+django__django-16877,django,New template filter `escapeseq`,https://github.com/django/django/pull/16877
+django__django-16899,django,ModelAdmin: Error message for readonly_fields's check does not include the field name,https://github.com/django/django/pull/16899
+django__django-16901,django,"On databases lacking XOR, Q(…) ^ Q(…) ^ Q(…) wrongly interpreted as exactly-one rather than parity",https://github.com/django/django/pull/16901
+django__django-16938,django,Serialization of m2m relation fails with custom manager using select_related,https://github.com/django/django/pull/16938
+django__django-16950,django,Django Admin with Inlines not using UUIDField default value,https://github.com/django/django/pull/16950
+django__django-17029,django,Apps.clear_cache() does not clear get_swappable_settings_name cache.,https://github.com/django/django/pull/17029
+django__django-17084,django,Cannot use aggregate over window functions since 4.2,https://github.com/django/django/pull/17084
+django__django-17087,django,Class methods from nested classes cannot be used as Field.default.,https://github.com/django/django/pull/17087
+django__django-7530,django,"makemigrations router.allow_migrate() calls for consistency checks use incorrect (app_label, model) pairs",https://github.com/django/django/pull/7530
+django__django-9296,django,Paginator just implement the __iter__ function,https://github.com/django/django/pull/9296
+matplotlib__matplotlib-13989,matplotlib,hist() no longer respects range=... when density=True,https://github.com/matplotlib/matplotlib/pull/13989
+matplotlib__matplotlib-14623,matplotlib,Inverting an axis using its limits does not work for log scale,https://github.com/matplotlib/matplotlib/pull/14623
+matplotlib__matplotlib-20488,matplotlib,test_huge_range_log is failing...,https://github.com/matplotlib/matplotlib/pull/20488
+matplotlib__matplotlib-20676,matplotlib,interactive SpanSelector incorrectly forces axes limits to include 0,https://github.com/matplotlib/matplotlib/pull/20676
+matplotlib__matplotlib-20826,matplotlib,"ax.clear() adds extra ticks, un-hides shared-axis tick labels",https://github.com/matplotlib/matplotlib/pull/20826
+matplotlib__matplotlib-20859,matplotlib,Adding a legend to a `SubFigure` doesn't work,https://github.com/matplotlib/matplotlib/pull/20859
+matplotlib__matplotlib-21568,matplotlib,[Bug]: Datetime axis with usetex is unclear,https://github.com/matplotlib/matplotlib/pull/21568
+matplotlib__matplotlib-22719,matplotlib,[Bug]: Confusing deprecation warning when empty data passed to axis with category units,https://github.com/matplotlib/matplotlib/pull/22719
+matplotlib__matplotlib-22865,matplotlib,[Bug]: Colorbar with drawedges=True and extend='both' does not draw edges at extremities,https://github.com/matplotlib/matplotlib/pull/22865
+matplotlib__matplotlib-22871,matplotlib,[Bug]: ConciseDateFormatter not showing year anywhere when plotting <12 months,https://github.com/matplotlib/matplotlib/pull/22871
+matplotlib__matplotlib-23299,matplotlib,[Bug]: get_backend() clears figures from Gcf.figs if they were created under rc_context,https://github.com/matplotlib/matplotlib/pull/23299
+matplotlib__matplotlib-23314,matplotlib,[Bug]: set_visible() not working for 3d projection,https://github.com/matplotlib/matplotlib/pull/23314
+matplotlib__matplotlib-23412,matplotlib,[Bug]: offset dash linestyle has no effect in patch objects,https://github.com/matplotlib/matplotlib/pull/23412
+matplotlib__matplotlib-23476,matplotlib,[Bug]: DPI of a figure is doubled after unpickling on M1 Mac,https://github.com/matplotlib/matplotlib/pull/23476
+matplotlib__matplotlib-24026,matplotlib,stackplot should not change Axes cycler,https://github.com/matplotlib/matplotlib/pull/24026
+matplotlib__matplotlib-24149,matplotlib,[Bug]: ax.bar raises for all-nan data on matplotlib 3.6.1,https://github.com/matplotlib/matplotlib/pull/24149
+matplotlib__matplotlib-24177,matplotlib,[Bug]: ax.hist density not auto-scaled when using histtype='step',https://github.com/matplotlib/matplotlib/pull/24177
+matplotlib__matplotlib-24570,matplotlib,[Bug]: `align` in `HPacker` is reversed,https://github.com/matplotlib/matplotlib/pull/24570
+matplotlib__matplotlib-24627,matplotlib,"cla(), clf() should unset the `.axes` and `.figure` attributes of deparented artists",https://github.com/matplotlib/matplotlib/pull/24627
+matplotlib__matplotlib-24637,matplotlib,AnnotationBbox gid not passed to renderer,https://github.com/matplotlib/matplotlib/pull/24637
+matplotlib__matplotlib-24870,matplotlib,[ENH]: Auto-detect bool arrays passed to contour()?,https://github.com/matplotlib/matplotlib/pull/24870
+matplotlib__matplotlib-24970,matplotlib,[Bug]: NumPy 1.24 deprecation warnings,https://github.com/matplotlib/matplotlib/pull/24970
+matplotlib__matplotlib-25122,matplotlib,[Bug]: Windows correction is not correct in `mlab._spectral_helper`,https://github.com/matplotlib/matplotlib/pull/25122
+matplotlib__matplotlib-25287,matplotlib,[Bug]: offsetText is colored based on tick.color instead of tick.labelcolor,https://github.com/matplotlib/matplotlib/pull/25287
+matplotlib__matplotlib-25311,matplotlib,[Bug]: Unable to pickle figure with draggable legend,https://github.com/matplotlib/matplotlib/pull/25311
+matplotlib__matplotlib-25332,matplotlib,[Bug]: Unable to pickle figure with aligned labels,https://github.com/matplotlib/matplotlib/pull/25332
+matplotlib__matplotlib-25479,matplotlib,Confusing (broken?) colormap name handling,https://github.com/matplotlib/matplotlib/pull/25479
+matplotlib__matplotlib-25775,matplotlib,[ENH]: Add get/set_antialiased to Text objects,https://github.com/matplotlib/matplotlib/pull/25775
+matplotlib__matplotlib-25960,matplotlib,[Bug]: wspace and hspace in subfigures not working,https://github.com/matplotlib/matplotlib/pull/25960
+matplotlib__matplotlib-26113,matplotlib,"Inconsistent behavior of hexbins mincnt parameter, depending on C parameter",https://github.com/matplotlib/matplotlib/pull/26113
+matplotlib__matplotlib-26208,matplotlib,[Bug]: dataLims get replaced by inf for charts with twinx if ax1 is a stackplot,https://github.com/matplotlib/matplotlib/pull/26208
+matplotlib__matplotlib-26291,matplotlib,[Bug]: Error while creating inset axes using `mpl_toolkits.axes_grid1.inset_locator.inset_axes`,https://github.com/matplotlib/matplotlib/pull/26291
+matplotlib__matplotlib-26342,matplotlib,[ENH]: ContourSet.set_paths,https://github.com/matplotlib/matplotlib/pull/26342
+matplotlib__matplotlib-26466,matplotlib,Updating an array passed as the xy parameter to annotate updates the anottation,https://github.com/matplotlib/matplotlib/pull/26466
+mwaskom__seaborn-3069,seaborn,Nominal scale should be drawn the same way as categorical scales,https://github.com/mwaskom/seaborn/pull/3069
+mwaskom__seaborn-3187,seaborn,Wrong legend values of large ranges,https://github.com/mwaskom/seaborn/pull/3187
+pallets__flask-5014,flask,Require a non-empty name for Blueprints,https://github.com/pallets/flask/pull/5014
+psf__requests-1142,requests,requests.get is ALWAYS sending content length,https://github.com/psf/requests/pull/1142
+psf__requests-1724,requests,Unicode method names cause UnicodeDecodeError for some requests in Python 2.7.2,https://github.com/psf/requests/pull/1724
+psf__requests-1766,requests,quote qop options in Digest Auth,https://github.com/psf/requests/pull/1766
+psf__requests-1921,requests,Removing a default header of a session,https://github.com/psf/requests/pull/1921
+psf__requests-2317,requests,method = builtin_str(method) problem,https://github.com/psf/requests/pull/2317
+psf__requests-2931,requests,Request with binary payload fails due to calling to_native_string,https://github.com/psf/requests/pull/2931
+psf__requests-5414,requests,Getting http://.example.com raises UnicodeError,https://github.com/psf/requests/pull/5414
+psf__requests-6028,requests,Proxy authentication bug,https://github.com/psf/requests/pull/6028
+pydata__xarray-2905,xarray,Variable.__setitem__ coercing types on objects with a values property,https://github.com/pydata/xarray/pull/2905
+pydata__xarray-3095,xarray,REGRESSION: copy(deep=True) casts unicode indices to object,https://github.com/pydata/xarray/pull/3095
+pydata__xarray-3151,xarray,xr.combine_by_coords raises ValueError if identical coordinates are non-monotonic,https://github.com/pydata/xarray/pull/3151
+pydata__xarray-3305,xarray,DataArray.quantile does not honor `keep_attrs`,https://github.com/pydata/xarray/pull/3305
+pydata__xarray-3677,xarray,Merging dataArray into dataset using dataset method fails,https://github.com/pydata/xarray/pull/3677
+pydata__xarray-3993,xarray,"DataArray.integrate has a 'dim' arg, but Dataset.integrate has a 'coord' arg",https://github.com/pydata/xarray/pull/3993
+pydata__xarray-4075,xarray,[bug] when passing boolean weights to weighted mean,https://github.com/pydata/xarray/pull/4075
+pydata__xarray-4094,xarray,to_unstacked_dataset broken for single-dim variables,https://github.com/pydata/xarray/pull/4094
+pydata__xarray-4356,xarray,sum: min_count is not available for reduction with more than one dimensions,https://github.com/pydata/xarray/pull/4356
+pydata__xarray-4629,xarray,merge(combine_attrs='override') does not copy attrs but instead references attrs from the first object,https://github.com/pydata/xarray/pull/4629
+pydata__xarray-4687,xarray,xr.where not preserving attributes,https://github.com/pydata/xarray/pull/4687
+pydata__xarray-4695,xarray,"Naming a dimension ""method"" throws error when calling "".loc""",https://github.com/pydata/xarray/pull/4695
+pydata__xarray-4966,xarray,Handling of signed bytes from OPeNDAP via pydap,https://github.com/pydata/xarray/pull/4966
+pydata__xarray-6461,xarray,xr.where with scalar as second argument fails with keep_attrs=True,https://github.com/pydata/xarray/pull/6461
+pydata__xarray-6599,xarray,`polyval` with timedelta64 coordinates produces wrong results,https://github.com/pydata/xarray/pull/6599
+pydata__xarray-6721,xarray,Accessing chunks on zarr backed xarray seems to load entire array into memory,https://github.com/pydata/xarray/pull/6721
+pydata__xarray-6744,xarray,"""center"" kwarg ignored when manually iterating over DataArrayRolling",https://github.com/pydata/xarray/pull/6744
+pydata__xarray-6938,xarray,`.swap_dims()` can modify original object,https://github.com/pydata/xarray/pull/6938
+pydata__xarray-6992,xarray,index refactor: more `_coord_names` than `_variables` on Dataset,https://github.com/pydata/xarray/pull/6992
+pydata__xarray-7229,xarray,"`xr.where(..., keep_attrs=True)` overwrites coordinate attributes",https://github.com/pydata/xarray/pull/7229
+pydata__xarray-7233,xarray,ds.Coarsen.construct demotes non-dimensional coordinates to variables,https://github.com/pydata/xarray/pull/7233
+pydata__xarray-7393,xarray,stack casts int32 dtype coordinate to int64,https://github.com/pydata/xarray/pull/7393
+pylint-dev__pylint-4551,pylint,Use Python type hints for UML generation,https://github.com/pylint-dev/pylint/pull/4551
+pylint-dev__pylint-4604,pylint,unused-import false positive for a module used in a type comment,https://github.com/pylint-dev/pylint/pull/4604
+pylint-dev__pylint-4661,pylint,Make pylint XDG Base Directory Specification compliant,https://github.com/pylint-dev/pylint/pull/4661
+pylint-dev__pylint-4970,pylint,Setting `min-similarity-lines` to `0` should stop pylint from checking duplicate code,https://github.com/pylint-dev/pylint/pull/4970
+pylint-dev__pylint-6386,pylint,Argument expected for short verbose option,https://github.com/pylint-dev/pylint/pull/6386
+pylint-dev__pylint-6528,pylint,Pylint does not respect ignores in `--recursive=y` mode,https://github.com/pylint-dev/pylint/pull/6528
+pylint-dev__pylint-6903,pylint,Running pylint in Kubernetes Pod with --jobs=0 fails,https://github.com/pylint-dev/pylint/pull/6903
+pylint-dev__pylint-7080,pylint,`--recursive=y` ignores `ignore-paths`,https://github.com/pylint-dev/pylint/pull/7080
+pylint-dev__pylint-7277,pylint,`pylint` removes first item from `sys.path` when running from `runpy`.,https://github.com/pylint-dev/pylint/pull/7277
+pylint-dev__pylint-8898,pylint,bad-names-rgxs mangles regular expressions with commas,https://github.com/pylint-dev/pylint/pull/8898
+pytest-dev__pytest-10051,pytest,caplog.get_records and caplog.clear conflict,https://github.com/pytest-dev/pytest/pull/10051
+pytest-dev__pytest-10081,pytest,unittest.TestCase.tearDown executed for classes marked with `unittest.skip` when running --pdb,https://github.com/pytest-dev/pytest/pull/10081
+pytest-dev__pytest-10356,pytest,Consider MRO when obtaining marks for classes,https://github.com/pytest-dev/pytest/pull/10356
+pytest-dev__pytest-5262,pytest,_pytest.capture.EncodedFile mode should not include `b` (binary),https://github.com/pytest-dev/pytest/pull/5262
+pytest-dev__pytest-5631,pytest,ValueError when collecting tests that patch an array,https://github.com/pytest-dev/pytest/pull/5631
+pytest-dev__pytest-5787,pytest,exception serialization should include chained exceptions,https://github.com/pytest-dev/pytest/pull/5787
+pytest-dev__pytest-5809,pytest,"Lexer ""python3"" in --pastebin feature causes HTTP errors",https://github.com/pytest-dev/pytest/pull/5809
+pytest-dev__pytest-5840,pytest,5.1.2 ImportError while loading conftest (windows import folder casing issues),https://github.com/pytest-dev/pytest/pull/5840
+pytest-dev__pytest-6197,pytest,Regression in 5.2.3: pytest tries to collect random __init__.py files,https://github.com/pytest-dev/pytest/pull/6197
+pytest-dev__pytest-6202,pytest,'.[' replaced with '[' in the headline shown of the test report,https://github.com/pytest-dev/pytest/pull/6202
+pytest-dev__pytest-7205,pytest,BytesWarning when using --setup-show with bytes parameter,https://github.com/pytest-dev/pytest/pull/7205
+pytest-dev__pytest-7236,pytest,unittest.TestCase.tearDown executed on skipped tests when running --pdb,https://github.com/pytest-dev/pytest/pull/7236
+pytest-dev__pytest-7324,pytest,Pytest crashes the interpreter on debug build for 3.8+,https://github.com/pytest-dev/pytest/pull/7324
+pytest-dev__pytest-7432,pytest,skipping: --runxfail breaks pytest.mark.skip location reporting,https://github.com/pytest-dev/pytest/pull/7432
+pytest-dev__pytest-7490,pytest,Pytest 6: Dynamically adding xfail marker in test no longer ignores failure,https://github.com/pytest-dev/pytest/pull/7490
+pytest-dev__pytest-7521,pytest,pytest 6.0.0rc1: capfd.readouterr() converts \r to \n,https://github.com/pytest-dev/pytest/pull/7521
+pytest-dev__pytest-7571,pytest,caplog fixture doesn't restore log level after test,https://github.com/pytest-dev/pytest/pull/7571
+pytest-dev__pytest-7982,pytest,Symlinked directories not collected since pytest 6.1.0,https://github.com/pytest-dev/pytest/pull/7982
+pytest-dev__pytest-8399,pytest,"Starting v6.2.0, unittest setUpClass fixtures are no longer ""private""",https://github.com/pytest-dev/pytest/pull/8399
+scikit-learn__scikit-learn-10297,scikit-learn,linear_model.RidgeClassifierCV's Parameter store_cv_values issue,https://github.com/scikit-learn/scikit-learn/pull/10297
+scikit-learn__scikit-learn-10844,scikit-learn,fowlkes_mallows_score returns RuntimeWarning when variables get too big,https://github.com/scikit-learn/scikit-learn/pull/10844
+scikit-learn__scikit-learn-10908,scikit-learn,CountVectorizer's get_feature_names raise not NotFittedError when the vocabulary parameter is provided,https://github.com/scikit-learn/scikit-learn/pull/10908
+scikit-learn__scikit-learn-11310,scikit-learn,Retrieving time to refit the estimator in BaseSearchCV,https://github.com/scikit-learn/scikit-learn/pull/11310
+scikit-learn__scikit-learn-11578,scikit-learn,"For probabilistic scorers, LogisticRegressionCV(multi_class='multinomial') uses OvR to calculate scores",https://github.com/scikit-learn/scikit-learn/pull/11578
+scikit-learn__scikit-learn-12585,scikit-learn,clone fails for parameters that are estimator types,https://github.com/scikit-learn/scikit-learn/pull/12585
+scikit-learn__scikit-learn-12682,scikit-learn,`SparseCoder` doesn't expose `max_iter` for `Lasso`,https://github.com/scikit-learn/scikit-learn/pull/12682
+scikit-learn__scikit-learn-12973,scikit-learn,LassoLarsIC: unintuitive copy_X behaviour,https://github.com/scikit-learn/scikit-learn/pull/12973
+scikit-learn__scikit-learn-13124,scikit-learn,sklearn.model_selection.StratifiedKFold either shuffling is wrong or documentation is misleading,https://github.com/scikit-learn/scikit-learn/pull/13124
+scikit-learn__scikit-learn-13135,scikit-learn,KBinsDiscretizer: kmeans fails due to unsorted bin_edges,https://github.com/scikit-learn/scikit-learn/pull/13135
+scikit-learn__scikit-learn-13142,scikit-learn,GaussianMixture predict and fit_predict disagree when n_init>1,https://github.com/scikit-learn/scikit-learn/pull/13142
+scikit-learn__scikit-learn-13328,scikit-learn,TypeError when supplying a boolean X to HuberRegressor fit,https://github.com/scikit-learn/scikit-learn/pull/13328
+scikit-learn__scikit-learn-13439,scikit-learn,Pipeline should implement __len__,https://github.com/scikit-learn/scikit-learn/pull/13439
+scikit-learn__scikit-learn-13496,scikit-learn,Expose warm_start in Isolation forest,https://github.com/scikit-learn/scikit-learn/pull/13496
+scikit-learn__scikit-learn-13779,scikit-learn,Voting estimator will fail at fit if weights are passed and an estimator is None,https://github.com/scikit-learn/scikit-learn/pull/13779
+scikit-learn__scikit-learn-14053,scikit-learn,IndexError: list index out of range in export_text when the tree only has one feature,https://github.com/scikit-learn/scikit-learn/pull/14053
+scikit-learn__scikit-learn-14087,scikit-learn,IndexError thrown with LogisticRegressionCV and refit=False,https://github.com/scikit-learn/scikit-learn/pull/14087
+scikit-learn__scikit-learn-14141,scikit-learn,Add joblib in show_versions,https://github.com/scikit-learn/scikit-learn/pull/14141
+scikit-learn__scikit-learn-14496,scikit-learn,[BUG] Optics float min_samples NN instantiation,https://github.com/scikit-learn/scikit-learn/pull/14496
+scikit-learn__scikit-learn-14629,scikit-learn,AttributeError with cross_val_predict(method='predict_proba') when using MultiOuputClassifier,https://github.com/scikit-learn/scikit-learn/pull/14629
+scikit-learn__scikit-learn-14710,scikit-learn,HistGradientBoostingClassifier does not work with string target when early stopping turned on,https://github.com/scikit-learn/scikit-learn/pull/14710
+scikit-learn__scikit-learn-14894,scikit-learn,ZeroDivisionError in _sparse_fit for SVM with empty support_vectors_,https://github.com/scikit-learn/scikit-learn/pull/14894
+scikit-learn__scikit-learn-14983,scikit-learn,RepeatedKFold and RepeatedStratifiedKFold do not show correct __repr__ string,https://github.com/scikit-learn/scikit-learn/pull/14983
+scikit-learn__scikit-learn-15100,scikit-learn,strip_accents_unicode fails to strip accents from strings that are already in NFKD form,https://github.com/scikit-learn/scikit-learn/pull/15100
+scikit-learn__scikit-learn-25102,scikit-learn,Preserving dtypes for DataFrame output by transformers that do not modify the input values,https://github.com/scikit-learn/scikit-learn/pull/25102
+scikit-learn__scikit-learn-25232,scikit-learn,"IterativeImputer has no parameter ""fill_value""",https://github.com/scikit-learn/scikit-learn/pull/25232
+scikit-learn__scikit-learn-25747,scikit-learn,FeatureUnion not working when aggregating data and pandas transform output selected,https://github.com/scikit-learn/scikit-learn/pull/25747
+scikit-learn__scikit-learn-25931,scikit-learn,"X does not have valid feature names, but IsolationForest was fitted with feature names",https://github.com/scikit-learn/scikit-learn/pull/25931
+scikit-learn__scikit-learn-25973,scikit-learn,Unable to pass splits to SequentialFeatureSelector,https://github.com/scikit-learn/scikit-learn/pull/25973
+scikit-learn__scikit-learn-26194,scikit-learn,Thresholds can exceed 1 in `roc_curve` while providing probability estimate,https://github.com/scikit-learn/scikit-learn/pull/26194
+scikit-learn__scikit-learn-26323,scikit-learn,`ColumnTransformer.set_output` ignores the `remainder` if it's an estimator,https://github.com/scikit-learn/scikit-learn/pull/26323
+scikit-learn__scikit-learn-9288,scikit-learn,KMeans gives slightly different result for n_jobs=1 vs. n_jobs > 1,https://github.com/scikit-learn/scikit-learn/pull/9288
+sphinx-doc__sphinx-10323,sphinx,Use of literalinclude prepend results in incorrect indent formatting for code eamples,https://github.com/sphinx-doc/sphinx/pull/10323
+sphinx-doc__sphinx-10435,sphinx,LaTeX: new Inline code highlighting from #10251 adds whitespace at start and end in pdf output,https://github.com/sphinx-doc/sphinx/pull/10435
+sphinx-doc__sphinx-10449,sphinx,"`autodoc_typehints = ""description""` causes autoclass to put a return type",https://github.com/sphinx-doc/sphinx/pull/10449
+sphinx-doc__sphinx-10466,sphinx,Message.locations duplicate unnecessary,https://github.com/sphinx-doc/sphinx/pull/10466
+sphinx-doc__sphinx-10614,sphinx,inheritance-diagram 404 links with SVG,https://github.com/sphinx-doc/sphinx/pull/10614
+sphinx-doc__sphinx-10673,sphinx,"toctree contains reference to nonexisting document 'genindex', 'modindex', 'search'",https://github.com/sphinx-doc/sphinx/pull/10673
+sphinx-doc__sphinx-11445,sphinx,Using rst_prolog removes top level headings containing a domain directive,https://github.com/sphinx-doc/sphinx/pull/11445
+sphinx-doc__sphinx-11510,sphinx,source-read event does not modify include'd files source,https://github.com/sphinx-doc/sphinx/pull/11510
+sphinx-doc__sphinx-7440,sphinx,glossary duplicate term with a different case,https://github.com/sphinx-doc/sphinx/pull/7440
+sphinx-doc__sphinx-7454,sphinx,Inconsistent handling of None by `autodoc_typehints`,https://github.com/sphinx-doc/sphinx/pull/7454
+sphinx-doc__sphinx-7462,sphinx,`IndexError: pop from empty list` for empty tuple type annotation,https://github.com/sphinx-doc/sphinx/pull/7462
+sphinx-doc__sphinx-7590,sphinx,C++ User Defined Literals not supported,https://github.com/sphinx-doc/sphinx/pull/7590
+sphinx-doc__sphinx-7748,sphinx,autodoc_docstring_signature with overloaded methods,https://github.com/sphinx-doc/sphinx/pull/7748
+sphinx-doc__sphinx-7757,sphinx,The default value for positional only argument has vanished,https://github.com/sphinx-doc/sphinx/pull/7757
+sphinx-doc__sphinx-7889,sphinx,Autodoc extension's mock file throws TypeError for generic-typed classes.,https://github.com/sphinx-doc/sphinx/pull/7889
+sphinx-doc__sphinx-7910,sphinx,Decorated __init__ doesn't show up in docs,https://github.com/sphinx-doc/sphinx/pull/7910
+sphinx-doc__sphinx-7985,sphinx,linkcheck could also check local (internal) links,https://github.com/sphinx-doc/sphinx/pull/7985
+sphinx-doc__sphinx-8035,sphinx,Support defining specific `:private-members:` for autodoc,https://github.com/sphinx-doc/sphinx/pull/8035
+sphinx-doc__sphinx-8056,sphinx,Render error when combining multiple input parameters in docstring,https://github.com/sphinx-doc/sphinx/pull/8056
+sphinx-doc__sphinx-8120,sphinx,locale/<language>/LC_MESSAGES/sphinx.po translation ignored,https://github.com/sphinx-doc/sphinx/pull/8120
+sphinx-doc__sphinx-8265,sphinx,docstring default arg is broken,https://github.com/sphinx-doc/sphinx/pull/8265
+sphinx-doc__sphinx-8269,sphinx,Linkcheck should report HTTP errors instead of Anchor not found,https://github.com/sphinx-doc/sphinx/pull/8269
+sphinx-doc__sphinx-8459,sphinx,"autodoc_type_aliases doesn't work when autodoc_typehints is set to ""description""",https://github.com/sphinx-doc/sphinx/pull/8459
+sphinx-doc__sphinx-8475,sphinx,Extend linkchecker GET fallback logic to handle Too Many Redirects,https://github.com/sphinx-doc/sphinx/pull/8475
+sphinx-doc__sphinx-8548,sphinx,autodoc inherited-members won't work for inherited attributes (data members).,https://github.com/sphinx-doc/sphinx/pull/8548
+sphinx-doc__sphinx-8551,sphinx,:type: and :rtype: gives false ambiguous class lookup warnings,https://github.com/sphinx-doc/sphinx/pull/8551
+sphinx-doc__sphinx-8593,sphinx,autodoc: `:meta public:` does not effect to variables,https://github.com/sphinx-doc/sphinx/pull/8593
+sphinx-doc__sphinx-8595,sphinx,autodoc: empty __all__ attribute is ignored,https://github.com/sphinx-doc/sphinx/pull/8595
+sphinx-doc__sphinx-8621,sphinx,"kbd role produces incorrect HTML when compound-key separators (-, + or ^) are used as keystrokes",https://github.com/sphinx-doc/sphinx/pull/8621
+sphinx-doc__sphinx-8638,sphinx,Instance variables link to other variables of the same name in the project,https://github.com/sphinx-doc/sphinx/pull/8638
+sphinx-doc__sphinx-8721,sphinx,viewcode creates pages for epub even if `viewcode_enable_epub=False` on `make html epub`,https://github.com/sphinx-doc/sphinx/pull/8721
+sphinx-doc__sphinx-9229,sphinx,"Inconsistent behaviour with type alias documentation (not overwriting all the default messages, just some)",https://github.com/sphinx-doc/sphinx/pull/9229
+sphinx-doc__sphinx-9230,sphinx,"Doc rendering is incorrect when :param has datatype dict(str,str)",https://github.com/sphinx-doc/sphinx/pull/9230
+sphinx-doc__sphinx-9258,sphinx,[RFE] Support union types specification using | (vertical bar/pipe),https://github.com/sphinx-doc/sphinx/pull/9258
+sphinx-doc__sphinx-9281,sphinx,Python Enum values (used to show default values in function signatures) are rendered ugly.,https://github.com/sphinx-doc/sphinx/pull/9281
+sphinx-doc__sphinx-9320,sphinx,`sphinx-quickstart` with existing conf.py doesn't exit easily,https://github.com/sphinx-doc/sphinx/pull/9320
+sphinx-doc__sphinx-9367,sphinx,1-element tuple rendered incorrectly,https://github.com/sphinx-doc/sphinx/pull/9367
+sphinx-doc__sphinx-9461,sphinx,Methods decorated with @classmethod and @property do not get documented.,https://github.com/sphinx-doc/sphinx/pull/9461
+sphinx-doc__sphinx-9591,sphinx,Cross-references don't work in property's type annotations,https://github.com/sphinx-doc/sphinx/pull/9591
+sphinx-doc__sphinx-9602,sphinx,Nitpick flags Literal annotation values as missing py:class,https://github.com/sphinx-doc/sphinx/pull/9602
+sphinx-doc__sphinx-9658,sphinx,Inherited classes not correctly documented when mocked,https://github.com/sphinx-doc/sphinx/pull/9658
+sphinx-doc__sphinx-9673,sphinx,autodoc_typehints_description_target not working with Napoleon,https://github.com/sphinx-doc/sphinx/pull/9673
+sphinx-doc__sphinx-9698,sphinx,An index entry with parens was registered for `py:method` directive with `:property:` option,https://github.com/sphinx-doc/sphinx/pull/9698
+sphinx-doc__sphinx-9711,sphinx,needs_extensions checks versions using strings,https://github.com/sphinx-doc/sphinx/pull/9711
+sympy__sympy-11618,sympy,distance calculation wrong,https://github.com/sympy/sympy/pull/11618
+sympy__sympy-12096,sympy,evalf does not call _imp_ recursively,https://github.com/sympy/sympy/pull/12096
+sympy__sympy-12419,sympy,Sum of the elements of an identity matrix is zero,https://github.com/sympy/sympy/pull/12419
+sympy__sympy-12481,sympy,`Permutation` constructor fails with non-disjoint cycles,https://github.com/sympy/sympy/pull/12481
+sympy__sympy-12489,sympy,combinatorics.Permutation can't be subclassed properly,https://github.com/sympy/sympy/pull/12489
+sympy__sympy-13031,sympy,Behavior of Matrix hstack and vstack changed in sympy 1.1,https://github.com/sympy/sympy/pull/13031
+sympy__sympy-13091,sympy,"Return NotImplemented, not False, upon rich comparison with unknown type",https://github.com/sympy/sympy/pull/13091
+sympy__sympy-13372,sympy,UnboundLocalError in evalf,https://github.com/sympy/sympy/pull/13372
+sympy__sympy-13480,sympy,.subs on coth(log(tan(x))) errors for certain integral values,https://github.com/sympy/sympy/pull/13480
+sympy__sympy-13551,sympy,"Product(n + 1 / 2**k, [k, 0, n-1]) is incorrect",https://github.com/sympy/sympy/pull/13551
+sympy__sympy-13615,sympy,Complement doesn't work when input is a mixture of Symbols and numbers,https://github.com/sympy/sympy/pull/13615
+sympy__sympy-13647,sympy,Matrix.col_insert() no longer seems to work correctly.,https://github.com/sympy/sympy/pull/13647
+sympy__sympy-13757,sympy,Multiplying an expression by a Poly does not evaluate when the expression is on the left side of the multiplication,https://github.com/sympy/sympy/pull/13757
+sympy__sympy-13798,sympy,latex() and mul_symbol,https://github.com/sympy/sympy/pull/13798
+sympy__sympy-13852,sympy,Add evaluation for polylog,https://github.com/sympy/sympy/pull/13852
+sympy__sympy-13877,sympy,Matrix determinant raises Invalid NaN comparison with particular symbolic entries,https://github.com/sympy/sympy/pull/13877
+sympy__sympy-13878,sympy,Precompute the CDF of several distributions where integration doesn't work well,https://github.com/sympy/sympy/pull/13878
+sympy__sympy-13974,sympy,Evaluating powers of `TensorProduct`,https://github.com/sympy/sympy/pull/13974
+sympy__sympy-14248,sympy,The difference of MatrixSymbols prints as a sum with (-1) coefficient,https://github.com/sympy/sympy/pull/14248
+sympy__sympy-14531,sympy,StrPrinter setting are not respected by certain subexpressions,https://github.com/sympy/sympy/pull/14531
+sympy__sympy-14711,sympy,vector add 0 error,https://github.com/sympy/sympy/pull/14711
+sympy__sympy-14976,sympy,lambdify(modules='mpmath') doesn't wrap rationals,https://github.com/sympy/sympy/pull/14976
+sympy__sympy-15017,sympy,`len` of rank-0 arrays returns 0,https://github.com/sympy/sympy/pull/15017
+sympy__sympy-15345,sympy,mathematica_code gives wrong output with Max,https://github.com/sympy/sympy/pull/15345
+sympy__sympy-15349,sympy,Incorrect result with Quaterniont.to_rotation_matrix(),https://github.com/sympy/sympy/pull/15349
+sympy__sympy-15599,sympy,"Mod(3*i, 2) unchanged",https://github.com/sympy/sympy/pull/15599
+sympy__sympy-15809,sympy,Zero-argument Min() and Max(),https://github.com/sympy/sympy/pull/15809
+sympy__sympy-15875,sympy,is_zero is incorrect on complex integer,https://github.com/sympy/sympy/pull/15875
+sympy__sympy-15976,sympy,A symbol ending with a number is made invisible when printing with MathML,https://github.com/sympy/sympy/pull/15976
+sympy__sympy-16450,sympy,Posify ignores is_finite assmptions,https://github.com/sympy/sympy/pull/16450
+sympy__sympy-16597,sympy,a.is_even does not imply a.is_finite,https://github.com/sympy/sympy/pull/16597
+sympy__sympy-16766,sympy,PythonCodePrinter doesn't support Indexed,https://github.com/sympy/sympy/pull/16766
+sympy__sympy-16792,sympy,autowrap with cython backend fails when array arguments do not appear in wrapped expr,https://github.com/sympy/sympy/pull/16792
+sympy__sympy-16886,sympy,"Morse encoding for ""1"" is not correct",https://github.com/sympy/sympy/pull/16886
+sympy__sympy-17139,sympy,simplify(cos(x)**I): Invalid comparison of complex I (fu.py),https://github.com/sympy/sympy/pull/17139
+sympy__sympy-17318,sympy,sqrtdenest raises IndexError,https://github.com/sympy/sympy/pull/17318
+sympy__sympy-17630,sympy,Exception when multiplying BlockMatrix containing ZeroMatrix blocks,https://github.com/sympy/sympy/pull/17630
+sympy__sympy-17655,sympy,Unexpected exception when multiplying geometry.Point and number,https://github.com/sympy/sympy/pull/17655
+sympy__sympy-18189,sympy,diophantine: incomplete results depending on syms order with permute=True,https://github.com/sympy/sympy/pull/18189
+sympy__sympy-18199,sympy,nthroot_mod function misses one root of x = 0 mod p.,https://github.com/sympy/sympy/pull/18199
+sympy__sympy-18211,sympy,`solveset` raises `NotImplementedError` instead of returning `ConditionSet`,https://github.com/sympy/sympy/pull/18211
+sympy__sympy-18698,sympy,sqf and sqf_list output is not consistant,https://github.com/sympy/sympy/pull/18698
+sympy__sympy-18763,sympy,Incorrect parenthesizing of Subs,https://github.com/sympy/sympy/pull/18763
+sympy__sympy-19040,sympy,Factor with extension=True drops a factor of y-1,https://github.com/sympy/sympy/pull/19040
+sympy__sympy-19346,sympy,srepr not printing dict and set properly,https://github.com/sympy/sympy/pull/19346
+sympy__sympy-19495,sympy,Strange/wrong? behaviour of subs with ConditionSet / ImageSet,https://github.com/sympy/sympy/pull/19495
+sympy__sympy-19637,sympy,kernS: 'kern' referenced before assignment,https://github.com/sympy/sympy/pull/19637
+sympy__sympy-19783,sympy,Dagger() * IdentityOperator() is not simplified,https://github.com/sympy/sympy/pull/19783
+sympy__sympy-19954,sympy,sylow_subgroup() IndexError,https://github.com/sympy/sympy/pull/19954
+sympy__sympy-20154,sympy,partitions() reusing the output dictionaries,https://github.com/sympy/sympy/pull/20154
+sympy__sympy-20428,sympy,Result from clear_denoms() prints like zero poly but behaves wierdly (due to unstripped DMP),https://github.com/sympy/sympy/pull/20428
+sympy__sympy-20438,sympy,`is_subset` gives wrong results,https://github.com/sympy/sympy/pull/20438
+sympy__sympy-20590,sympy,Symbol instances have __dict__ since 1.7?,https://github.com/sympy/sympy/pull/20590
+sympy__sympy-20801,sympy,S(0.0) == S.false returns True,https://github.com/sympy/sympy/pull/20801
+sympy__sympy-20916,sympy,pprint unicode does not format subscripts on Greek letters,https://github.com/sympy/sympy/pull/20916
+sympy__sympy-21379,sympy,Unexpected `PolynomialError` when using simple `subs()` for particular expressions,https://github.com/sympy/sympy/pull/21379
+sympy__sympy-21596,sympy,bug in is_subset(Reals),https://github.com/sympy/sympy/pull/21596
+sympy__sympy-21612,sympy,Latex parsing of fractions yields wrong expression due to missing brackets,https://github.com/sympy/sympy/pull/21612
+sympy__sympy-21847,sympy,itermonomials returns incorrect monomials when using min_degrees argument,https://github.com/sympy/sympy/pull/21847
+sympy__sympy-21930,sympy,Issues with Latex printing output in second quantization module,https://github.com/sympy/sympy/pull/21930
+sympy__sympy-22080,sympy,Mod function lambdify bug,https://github.com/sympy/sympy/pull/22080
+sympy__sympy-22456,sympy,Argument invariance of codegen.ast String,https://github.com/sympy/sympy/pull/22456
+sympy__sympy-22714,sympy,simpify gives `Imaginary coordinates are not permitted.` with evaluate(False),https://github.com/sympy/sympy/pull/22714
+sympy__sympy-22914,sympy,PythonCodePrinter doesn't support Min and Max,https://github.com/sympy/sympy/pull/22914
+sympy__sympy-23262,sympy,Python code printer not respecting tuple with one element,https://github.com/sympy/sympy/pull/23262
+sympy__sympy-23413,sympy,bug with HNF removing rows,https://github.com/sympy/sympy/pull/23413
+sympy__sympy-23534,sympy,Using symbols to create functions doesn't work if there is an extra layer of parentheses,https://github.com/sympy/sympy/pull/23534
+sympy__sympy-23824,sympy,physics.hep.kahane_simplify() incorrectly reverses order of leading uncontracted gamma matrices,https://github.com/sympy/sympy/pull/23824
+sympy__sympy-23950,sympy,Contains.as_set returns Contains,https://github.com/sympy/sympy/pull/23950
+sympy__sympy-24066,sympy,SI._collect_factor_and_dimension() cannot properly detect that exponent is dimensionless,https://github.com/sympy/sympy/pull/24066
+sympy__sympy-24213,sympy,collect_factor_and_dimension does not detect equivalent dimensions in addition,https://github.com/sympy/sympy/pull/24213
+sympy__sympy-24443,sympy,`_check_homomorphism` is broken on PermutationGroups,https://github.com/sympy/sympy/pull/24443
+sympy__sympy-24539,sympy,`PolyElement.as_expr()` not accepting symbols,https://github.com/sympy/sympy/pull/24539
+sympy__sympy-24562,sympy,Rational calc value error,https://github.com/sympy/sympy/pull/24562
+sympy__sympy-24661,sympy,The evaluate=False parameter to `parse_expr` is ignored for relationals,https://github.com/sympy/sympy/pull/24661

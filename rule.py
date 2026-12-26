@@ -29,6 +29,10 @@ NOT_SOURCE = re.compile(
     r"|\.(?:md|rst|txt)$")
 
 
+# The side count: words of praise the model writes between its tool calls.
+CHEERS = [re.compile(rf"(?<![\w-]){word}!") for word in ("Perfect", "Excellent", "Great")]
+
+
 def outcome(command, code, tail):
     """passed, failed or unreadable. tail is the last 400 characters of the output.
     The exit code only counts when no pipe or semicolon can hide it."""
