@@ -115,7 +115,8 @@ In four series the older model says "Perfect!" at least once per bug on average 
 | Kimi K2.5, K2.6 | 2,968 | 28 |
 | GLM-5, GLM-5.1 | 1,993 | 46 |
 
-- MiniMax M2.7 and M3 don't say it either. Two older steps go the other way: Kimi K2 Thinking to K2.5 (7.3 to 5.9 per bug) and GLM-4.7 to GLM-5 (2.9 to 4.0). Those are all the steps in this data where the older model says it regularly. Alibaba's and NVIDIA's models still do.
+- MiniMax M2.7 and M3 don't say it either.
+- In three other steps the next version kept saying it: Kimi K2 Thinking to K2.5 (7.3 to 5.9 per bug), GLM-4.7 to GLM-5 (2.9 to 4.0) and Qwen3 Coder 480B to Qwen3 Coder Next (6.5 to 11.3). Together with the four above, those are all the steps in this data where the older model says it regularly.
 - The task text is the same for all 34 models, word for word. The system instructions are identical for the MiniMax pair and the Claude pair. For the Kimi pair and the GLM pair, one line was changed and 15 were added: rules about installing packages, about pull requests that are already closed, and a note to add when posting messages people will read. None is about tone or praise.
 - It isn't the software: other models that ran in the same weeks kept saying it.
 - `cheers.py` counts five words, in the visible text and in the thinking. "Great!" and "Good!" went the same way as "Perfect!". "Excellent!" went down but didn't disappear: MiniMax M2.5 still says it 321 times.

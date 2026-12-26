@@ -1,0 +1,40 @@
+# Counts "Perfect!" again, straight from the original logs, and compares with data/cheers.csv.
+# Started by hand, never on a schedule: the logs are large and somebody else pays for them.
+name: cheers
+on:
+  workflow_dispatch:
+    inputs:
+      models:
+        description: JSON list of models from data/runs.csv
+        default: '["MiniMax-M2.1", "MiniMax-M2.5", "claude-sonnet-4-5", "claude-sonnet-4-6", "Kimi-K2.5", "Kimi-K2.6", "GLM-5", "GLM-5.1"]'
+permissions:
+  contents: read
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        model: ${{ fromJSON(inputs.models) }}
+    name: ${{ matrix.model }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Count
+        env:
+          MODEL: ${{ matrix.model }}
+        run: python3 cheers.py data/runs.csv counted.csv "$MODEL"
+      - name: Compare with data/cheers.csv
+        env:
+          MODEL: ${{ matrix.model }}
+        run: |
+          python3 - <<'PY'
+          import csv, os, sys
+          model = os.environ["MODEL"]
+          ours = next(r for r in csv.DictReader(open("data/cheers.csv")) if r["model"] == model)
+          new = next(csv.DictReader(open("counted.csv")))
+          for k in new:
+              print(f"{k:26} {new[k]:>12} {'' if new[k] == ours[k] else 'but data/cheers.csv says ' + ours[k]}")
+          sys.exit(new != ours)
+          PY
