@@ -93,3 +93,34 @@ Added on December 26, 2026 at 00:01 UTC, again before looking at the other 32 mo
 - It's a habit. We won't call it a sign of a bad model.
 
 What the two models showed: Kimi K2 Thinking 3,635 times, at least once in each of its 498 sessions, 7.4 per session when the fix worked and 7.0 when it didn't. Claude Sonnet 4.5 711 times, in 182 of 500 sessions, 1.5 and 1.3.
+
+### What all 34 showed
+
+Added on December 26, 2026, after counting.
+
+- 10 models say it in more than half of their sessions. We expected at least five.
+- No GPT model says it, not once in 2,000 sessions.
+- Twelve models average at least one per bug. For nine of them the mean for failed fixes is 0.8 to 1.2 times the mean for the ones that worked, as expected. Three fall outside: Nemotron 3 Nano (0.74), Qwen3 Coder Next (0.795) and Qwen3.6 Plus (0.799). Ten of the twelve say it a little more when the fix works. On average it's 5.8 per bug when it works and 5.2 when it doesn't.
+
+### Something we weren't looking for
+
+We noticed this after the count, so there was no rule for it beforehand. It uses the same count as above.
+
+In four series the older model says "Perfect!" at least once per bug on average and the next version hardly ever does:
+
+| | older version | next version |
+|---|---:|---:|
+| MiniMax M2.1, M2.5 | 1,733 | 0 |
+| Claude Sonnet 4.5, 4.6 | 711 | 0 |
+| Kimi K2.5, K2.6 | 2,968 | 28 |
+| GLM-5, GLM-5.1 | 1,993 | 46 |
+
+- MiniMax M2.7 and M3 don't say it either. Two older steps go the other way: Kimi K2 Thinking to K2.5 (7.3 to 5.9 per bug) and GLM-4.7 to GLM-5 (2.9 to 4.0). Those are all the steps in this data where the older model says it regularly. Alibaba's and NVIDIA's models still do.
+- The task text is the same for all 34 models, word for word. The system instructions are identical for the MiniMax pair and the Claude pair. For the Kimi pair and the GLM pair, one line was changed and 15 were added: rules about installing packages, about pull requests that are already closed, and a note to add when posting messages people will read. None is about tone or praise.
+- It isn't the software: other models that ran in the same weeks kept saying it.
+- `cheers.py` counts five words, in the visible text and in the thinking. "Great!" and "Good!" went the same way as "Perfect!". "Excellent!" went down but didn't disappear: MiniMax M2.5 still says it 321 times.
+- MiniMax and Kimi log their thinking at similar length in both versions, so it can be compared there: "Perfect!", "Great!" and "Good!" together went from 4,621 to 10 and from 7,906 to 287. "Interesting!" went up, from 226 to 450 and from 422 to 621. Claude's log may contain a summary instead of the thinking itself, and GLM-5.1's is much shorter than GLM-5's.
+- Kimi K2.6 writes much less between its steps than K2.5. Per step with text, "Perfect!" went from 22% to 1.4%.
+- Sessions with a log: 500 for each, except Claude Sonnet 4.6 (499) and GLM-5.1 (498).
+
+We don't know why it happened.

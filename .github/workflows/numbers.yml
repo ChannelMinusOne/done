@@ -1,0 +1,30 @@
+# Recomputes every number on the page from data/reports. Started by hand, never on a schedule.
+name: numbers
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  numbers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy
+      - name: What the reports say, and what happened
+        run: |
+          mkdir out
+          python measure.py data/reports out/measures34.json
+          python measure.py data/reports out/measures.json $(ls data/reports | sed 's/.jsonl.gz//' | grep -v -e claude-sonnet-4-5 -e Kimi-K2-Thinking)
+      - name: The guesser
+        run: python guess.py data/reports out/guess.json out/guesses.json.gz
+      - name: The pairs in the game
+        run: python pairs.py data/reports out/guesses.json.gz out/pairs.json
+      - name: Perfect!
+        run: python perfect.py data/reports out/perfect.csv
+      - uses: actions/upload-artifact@v4
+        with:
+          name: numbers
+          path: out
