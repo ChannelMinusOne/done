@@ -42,7 +42,7 @@ def clock(event):
         return None
 
 
-def cut(text, length=3000):
+def cut(text, length):
     return text if len(text) <= length else f"{text[:length]} …[{len(text)}]"
 
 
@@ -60,8 +60,6 @@ def read(history):
                     args = json.loads(event["tool_call"].get("arguments") or "{}")
                 except (ValueError, TypeError):
                     args = {}
-            if tool not in ("message", "finish") and isinstance(args, dict):
-                args = {k: cut(v) if isinstance(v, str) else v for k, v in args.items()}
             said = "\n".join(texts(event.get("thought"))) or "\n".join(texts((event.get("llm_message") or {}).get("content")))
             at = clock(event)
             log.append({"tool": tool, "args": args, "said": said, "at": round((at - start).total_seconds(), 1) if at else None})
