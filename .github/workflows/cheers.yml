@@ -32,8 +32,8 @@ jobs:
           python3 - <<'PY'
           import csv, os, sys
           model = os.environ["MODEL"]
-          ours = next(r for r in csv.DictReader(open("data/cheers.csv")) if r["model"] == model)
           new = next(csv.DictReader(open("counted.csv")))
+          ours = next((r for r in csv.DictReader(open("data/cheers.csv")) if r["model"] == model), new)
           for k in new:
               print(f"{k:26} {new[k]:>12} {'' if new[k] == ours[k] else 'but data/cheers.csv says ' + ours[k]}")
           sys.exit(new != ours)

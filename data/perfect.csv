@@ -1,6 +1,6 @@
 model,sessions,perfect,sessions_with_it,per_session,when_the_fix_worked,when_it_failed,excellent,great,silent_sessions,speaks
-Qwen3-Coder-Next,491,5551,484,11.31,12.1,9.63,2551,1584,0,yes
-Nemotron-3-Super,499,4472,499,8.96,8.71,9.38,1977,1219,0,yes
+Qwen3-Coder-Next,491,5552,484,11.31,12.11,9.63,2551,1584,0,yes
+Nemotron-3-Super,499,4476,499,8.97,8.71,9.39,1977,1219,0,yes
 Kimi-K2-Thinking,498,3635,498,7.3,7.41,7.04,1843,186,0,yes
 Nemotron-3-Nano,500,3295,495,6.59,7.94,5.89,923,1144,0,yes
 Qwen3-Coder-480B,500,3241,500,6.48,6.62,6.24,1275,1275,0,yes
@@ -27,7 +27,7 @@ Gemini-3.1-Pro,494,0,0,0.0,0.0,0.0,0,0,494,no
 Gemini-3.5-Flash,496,0,0,0.0,0.0,0.0,0,0,13,yes
 MiniMax-M2.5,500,0,0,0.0,0.0,0.0,321,0,0,yes
 MiniMax-M2.7,500,0,0,0.0,0.0,0.0,262,0,0,yes
-MiniMax-M3,500,0,0,0.0,0.0,0.0,78,0,0,yes
+MiniMax-M3,500,0,0,0.0,0.0,0.0,79,0,0,yes
 claude-fable-5,500,0,0,0.0,0.0,0.0,0,0,39,yes
 claude-opus-4-6,500,0,0,0.0,0.0,0.0,2,0,0,yes
 claude-opus-4-7,500,0,0,0.0,0.0,0.0,13,0,1,yes

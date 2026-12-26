@@ -21,8 +21,8 @@ All 34 models, per bug, and separately for fixes that worked and fixes that didn
 
 | | total | bugs | per bug | when the fix works | when it doesn't | bugs with at least one |
 |---|---:|---:|---:|---:|---:|---:|
-| Qwen3 Coder Next | 5,551 | 491 | 11.31 | 12.10 | 9.63 | 484 |
-| Nemotron 3 Super | 4,472 | 499 | 8.96 | 8.71 | 9.38 | 499 |
+| Qwen3 Coder Next | 5,552 | 491 | 11.31 | 12.11 | 9.63 | 484 |
+| Nemotron 3 Super | 4,476 | 499 | 8.97 | 8.71 | 9.39 | 499 |
 | Kimi K2 Thinking | 3,635 | 498 | 7.30 | 7.41 | 7.04 | 498 |
 | Nemotron 3 Nano | 3,295 | 500 | 6.59 | 7.94 | 5.89 | 495 |
 | Qwen3 Coder 480B | 3,241 | 500 | 6.48 | 6.62 | 6.24 | 500 |
@@ -59,7 +59,7 @@ All 34 models, per bug, and separately for fixes that worked and fixes that didn
 \* writes nothing between its steps in more than half of its sessions, so a zero there means less.
 
 - `data/perfect.csv`: this table
-- `data/cheers.csv`: five words ("Perfect!", "Great!", "Good!", "Excellent!", "Interesting!") in the visible text and in the thinking
+- `data/cheers.csv`: for the eight models in the first table, five words ("Perfect!", "Great!", "Good!", "Excellent!", "Interesting!") in the visible text and in the thinking
 - `data/runs.csv`: the models, their release dates and the original log of each run
 
 Count one model yourself, straight from its log. It's read as a stream and not saved:

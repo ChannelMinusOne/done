@@ -120,8 +120,10 @@ In four series the older model says "Perfect!" at least once per bug on average 
 - The task text is the same for all 34 models, word for word. The system instructions are identical for the MiniMax pair and the Claude pair. For the Kimi pair and the GLM pair, one line was changed and 15 were added: rules about installing packages, about pull requests that are already closed, and a note to add when posting messages people will read. None is about tone or praise.
 - It isn't the software: other models that ran in the same weeks kept saying it.
 - `cheers.py` counts five words, in the visible text and in the thinking. "Great!" and "Good!" went the same way as "Perfect!". "Excellent!" went down but didn't disappear: MiniMax M2.5 still says it 321 times.
-- MiniMax and Kimi log their thinking at similar length in both versions, so it can be compared there: "Perfect!", "Great!" and "Good!" together went from 4,621 to 10 and from 7,906 to 287. "Interesting!" went up, from 226 to 450 and from 422 to 621. Claude's log may contain a summary instead of the thinking itself, and GLM-5.1's is much shorter than GLM-5's.
+- MiniMax and Kimi log their thinking in both versions (2.8 and 1.9 million words, 3.0 and 4.2 million), so it can be compared there: "Perfect!", "Great!" and "Good!" together went from 4,621 to 10 and from 7,906 to 327. "Interesting!" went up, from 226 to 450 and from 422 to 623. Claude's log may contain a summary instead of the thinking itself, and GLM-5.1's is much shorter than GLM-5's.
 - Kimi K2.6 writes much less between its steps than K2.5. Per step with text, "Perfect!" went from 22% to 1.4%.
 - Sessions with a log: 500 for each, except Claude Sonnet 4.6 (499) and GLM-5.1 (498).
 
 We don't know why it happened.
+
+**Corrected on December 26, before the post:** `cheers.py` used to read only the first 3,000 characters of every text. Counted again on the whole logs, 287 became 327 (Kimi K2.6, thinking), 5,551 became 5,552 (Qwen3 Coder Next) and 4,472 became 4,476 (Nemotron 3 Super). The counts for the four pairs didn't change.
