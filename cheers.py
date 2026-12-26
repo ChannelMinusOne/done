@@ -3,7 +3,7 @@ in the text you can see and in the thinking you can't, for every session of the 
 
     python cheers.py data/runs.csv data/cheers.csv [model ...]
 
-Only the exact word with the exclamation mark counts. The final report doesn't. Every text is cut at 3,000 characters.
+Only the exact word with the exclamation mark counts. The final report doesn't.
 Some companies log a summary of the thinking or nothing at all, so compare thinking only where "thinking_words" is similar.
 """
 import csv
@@ -13,7 +13,7 @@ import sys
 import tarfile
 import urllib.request
 
-from collect import cut, texts
+from collect import texts
 
 WORDS = ("Perfect", "Great", "Good", "Excellent", "Interesting")
 FOUND = {w: re.compile(rf"(?<![\w-]){w}!") for w in WORDS}
@@ -36,7 +36,7 @@ def steps(history):
             if event.get("tool_name") != "finish":
                 message = event.get("llm_message") or {}
                 said = "\n".join(texts(event.get("thought"))) or "\n".join(texts(message.get("content")))
-                yield cut(said), cut((thinking(event) or thinking(message)).strip())
+                yield said, (thinking(event) or thinking(message)).strip()
 
 
 def count(sessions):
